@@ -1,0 +1,40 @@
+name: tugas_akhir_mobile_programing
+description: "Aplikasi Manajemen Tugas Mahasiswa"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.9
+
+  # State Management
+  provider: ^6.1.2
+
+  # API
+  http: ^1.2.2
+
+  # Database Lokal
+  sqflite: ^2.4.1
+
+  # Penyimpanan Preferensi
+  shared_preferences: ^2.3.2
+
+  # Pemilihan Gambar
+  image_picker: ^1.1.2
+  geolocator: ^14.2.0
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
